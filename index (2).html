@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>PepsiCo Portfolio Game</title>
+</head>
+
+<body style="font-family: Arial; background:#f4f6f8;">
+
+  <div style="max-width:700px; margin:50px auto; background:white; padding:30px; border-radius:10px;">
+    
+    <h2 style="text-align:center; color:#0033a0;">
+      PepsiCo Portfolio Decision Game
+    </h2>
+
+    <p style="text-align:center;">
+      Choose the strategy you would prioritize
+    </p>
+
+    <div id="question">
+      <p><b>Market demand is changing. What is your focus?</b></p>
+
+      <button onclick="showResult('health')" style="width:100%; padding:10px; margin:10px;">
+        Health & Wellness Snacks
+      </button>
+
+      <button onclick="showResult('snacks')" style="width:100%; padding:10px; margin:10px;">
+        Core Salty Snacks
+      </button>
+
+      <button onclick="showResult('beverages')" style="width:100%; padding:10px; margin:10px;">
+        Functional & Zero Sugar Beverages
+      </button>
+    </div>
+
+    <div id="result" style="display:none; margin-top:20px;"></div>
+
+  </div>
+
+  <script>
+    function showResult(choice) {
+      var resultDiv = document.getElementById("result");
+      var questionDiv = document.getElementById("question");
+
+      questionDiv.style.display = "none";
+      resultDiv.style.display = "block";
+
+      if (choice === "health") {
+        resultDiv.innerHTML =
+          "<h3>Health & Wellness Portfolio</h3>" +
+          "<p>Quaker, Baked Lay's, Simply, SodaStream</p>" +
+          "<p>Focus on long-term growth and health trends.</p>";
+      }
+
+      if (choice === "snacks") {
+        resultDiv.innerHTML =
+          "<h3>Core Snack Portfolio</h3>" +
+          "<p>Lay's, Doritos, Cheetos, Tostitos</p>" +
+          "<p>Defend market leadership and volume growth.</p>";
+      }
+
+      if (choice === "beverages") {
+        resultDiv.innerHTML =
+          "<h3>Beverage Portfolio</h3>" +
+          "<p>Pepsi Zero, Gatorade, Bubly</p>" +
+          "<p>Drive performance, hydration, and zero sugar growth.</p>";
+      }
+    }
+  </script>
+
+</body>
+</html>
